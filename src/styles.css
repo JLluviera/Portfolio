@@ -1,0 +1,15 @@
+/* 1. PRIMERA LÍNEA OBLIGATORIA: Inicializa Tailwind */
+@import "tailwindcss";
+
+/* 2. SEGUNDA LÍNEA: Tu configuración de diseño personalizada */
+@theme {
+  --color-fondo-beige: #F9F6F0;
+  --color-fondo-azul: #0F2042;
+  --color-texto-oscuro: #1A2232;
+  --color-texto-mutado: #5C6479;
+  --color-acento-azul: #2A67DE;
+
+  --font-titulos: 'IBM Plex Sans', sans-serif;
+  --font-cuerpo: 'Plus Jakarta Sans', sans-serif;
+}
+
